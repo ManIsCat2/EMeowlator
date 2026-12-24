@@ -49,9 +49,9 @@ sudo pacman -S qt6-base sdl3 base-devel clang
 sudo dnf install qt6-qtbase-devel SDL3-devel make clang
 ```
 
-### Windows (MinGW)
+### Windows (UCRT64)
 ```bash
-pacman -S mingw-w64-x86_64-SDL3 mingw-w64-x86_64-qt6 mingw-w64-x86_64-toolchain mingw-w64-x86_64-ntldd mingw-w64-x86_64-pkg-config
+pacman -S mingw-w64-ucrt-x86_64-sdl3 mingw-w64-ucrt-x86_64-qt6 mmingw-w64-ucrt-x86_64-toolchain mingw-w64-ucrt-x86_64-ntldd mingw-w64-ucrt-x86_64-pkg-config
 ```
 
 ## Step 2: Clone the Repository
