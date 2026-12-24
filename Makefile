@@ -10,7 +10,7 @@ ifeq ($(OS),Windows_NT)
 else
     CXX := clang++
     CXXFLAGS := -Wall -Wextra -Wno-parentheses -O3 -Iinclude -g #-fsanitize=address -fsanitize=undefined
-    EXEEXT :=
+    EXEEXT := .$(shell uname -m)
 endif
 
 LDFLAGS := $(shell pkg-config --libs Qt6Widgets sdl3) #-fsanitize=address -fsanitize=undefined
@@ -31,7 +31,7 @@ OBJECTS := $(patsubst %.cpp,$(BUILD_DIR)/%.o,$(SOURCES))
 ifeq ($(OS),Windows_NT)
 all: $(BUILD_DIR) $(BUILD_DIR)/$(TARGET)$(EXEEXT) deploydll
 else
-all: $(BUILD_DIR) $(BUILD_DIR)/$(TARGET)
+all: $(BUILD_DIR) $(BUILD_DIR)/$(TARGET)$(EXEEXT)
 endif
 
 $(BUILD_DIR)/$(TARGET)$(EXEEXT): $(OBJECTS)

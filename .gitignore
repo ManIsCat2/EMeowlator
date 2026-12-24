@@ -18,3 +18,4 @@ saves/*
 *.sh
 compile_commands.json
 !bootroms/*
+*.py
